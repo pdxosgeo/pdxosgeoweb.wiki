@@ -7,14 +7,14 @@ For future notifications, some next things to consider:
 * Next meeting is October 16
 
 ## Roll Call
-Tanya - coastal; utility GIS; works on data portals
-Stephen - little GIS spatial analytics; db work; data 
-Tim W. - long time member. Boundaries on ocean. Turf.js contributed. Dotsconnect. 
-Ben - Trimet - 
-Wes - CS engineer
-Ryan - software web portal work
-Megan - Hackoregon
-Mathias - works with Descartes labs 
+- Tanya - coastal; utility GIS; works on data portals
+- Stephen - little GIS spatial analytics; db work; data 
+- Tim W. - long time member. Boundaries on ocean. Turf.js contributer. Dotsconnect. 
+- Ben - Trimet
+- Wes - CS engineer
+- Ryan - software web portal work
+- Megan - Hackoregon
+- Mathias - Descartes labs RS
 
 
 
