@@ -8,7 +8,7 @@ For future notifications, some next things to consider:
 
 ## Roll Call
 - Tanya - coastal; utility GIS; works on data portals
-- Stephen - little GIS spatial analytics; db work; data 
+- Stephen - some GIS spatial analytics; db work; data 
 - Tim W. - long time member. Boundaries on ocean. Turf.js contributer. Dotsconnect. 
 - Ben - Trimet
 - Wes - CS engineer
@@ -34,11 +34,11 @@ Meeting templates from CUGOS
     - Example: TNC power of place
     - Zoom - remote speakers
 
-- Blue Sky - 501(c)3
+- Blue Sky
+    -  501(c)3?
     - Possibly merging with CUGOS
 
-
-- Google Group
+- Google Group. We need:
     - Announcements 
     - Welcome Posts, post-meeting post
     - Template
