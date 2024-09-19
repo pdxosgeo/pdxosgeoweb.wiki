@@ -1,8 +1,10 @@
 # PDXOSGEO Sep 18, 2024
 
+For future notifications, some next things to consider:
 * Calagator
 * Planning
 * Meeting after GIS Day Nov 20 (third Wednesday)
+* Next meeting is October 16
 
 ## Roll Call
 Tanya - coastal; utility GIS; works on data portals
