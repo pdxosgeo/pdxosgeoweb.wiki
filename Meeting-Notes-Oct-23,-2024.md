@@ -10,6 +10,7 @@
 - Tanya - coastal; utility GIS; works on data portals
 - Ryan - software web portal work
 - Rafa - remote
+- Regan - GIS in Healthcare for regulatory compliance
 - (add yourself if you were there 😉 )
 
 ## Notes
